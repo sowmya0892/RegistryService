@@ -1,0 +1,17 @@
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\bin\Debug\net8.0\RegistryService.MigrationRunner.deps.json
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\bin\Debug\net8.0\RegistryService.MigrationRunner.runtimeconfig.json
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\bin\Debug\net8.0\RegistryService.MigrationRunner.dll
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\bin\Debug\net8.0\RegistryService.MigrationRunner.pdb
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\bin\Debug\net8.0\RegistryService.Repository.dll
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\bin\Debug\net8.0\RegistryService.Repository.pdb
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.csproj.AssemblyReference.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.AssemblyInfoInputs.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.AssemblyInfo.cs
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.csproj.CoreCompileInputs.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\Registry.83D8D893.Up2Date
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.dll
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\refint\RegistryService.MigrationRunner.dll
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.pdb
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\RegistryService.MigrationRunner.genruntimeconfig.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.MigrationRunner\obj\Debug\net8.0\ref\RegistryService.MigrationRunner.dll

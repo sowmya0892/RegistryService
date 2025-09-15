@@ -1,0 +1,14 @@
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\bin\Debug\net8.0\RegistryService.Repository.deps.json
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\bin\Debug\net8.0\RegistryService.Repository.runtimeconfig.json
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\bin\Debug\net8.0\RegistryService.Repository.dll
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\bin\Debug\net8.0\RegistryService.Repository.pdb
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.csproj.AssemblyReference.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.AssemblyInfoInputs.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.AssemblyInfo.cs
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.csproj.CoreCompileInputs.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.dll
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\refint\RegistryService.Repository.dll
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.pdb
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\RegistryService.Repository.genruntimeconfig.cache
+C:\Users\SowmyaPurushotham\Desktop\RegistryService\RegistryService.Repository\obj\Debug\net8.0\ref\RegistryService.Repository.dll
